@@ -313,10 +313,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#visual-dashboard" class="md-nav__link">
+  <a href="#visual-dashboards" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Visual Dashboard
+        Visual Dashboards
       
     </span>
   </a>
@@ -937,10 +937,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#visual-dashboard" class="md-nav__link">
+  <a href="#visual-dashboards" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Visual Dashboard
+        Visual Dashboards
       
     </span>
   </a>
@@ -1022,12 +1022,18 @@ linkml-data-qc data/ -s schema.yaml -t TargetClass --min-compliance 70
 <li><strong>Visual dashboards</strong> - Generate PNG dashboard images (optional viz extras)</li>
 <li><strong>CI/CD integration</strong> - Exit codes for automated pipelines</li>
 </ul>
-<h2 id="visual-dashboard">Visual Dashboard</h2>
+<h2 id="visual-dashboards">Visual Dashboards</h2>
 <p>Generate visual QC dashboards to quickly assess data quality:</p>
 <pre><code class="language-bash">pip install linkml-data-qc[viz]
+
+# Single PNG dashboard
 linkml-data-qc data.yaml -s schema.yaml -t MyClass --dashboard qc_dashboard.png
+
+# Full HTML dashboard site (for GitHub Pages)
+linkml-data-qc data/ -s schema.yaml -t MyClass --dashboard-dir ./dashboard/
 </code></pre>
 <p><img alt="Example Dashboard" src="assets/dashboards/dashboard_example.png" /></p>
+<p>See a live example: <a href="https://monarch-initiative.github.io/dismech/dashboard/">dismech QC Dashboard</a></p>
 <h2 id="documentation">Documentation</h2>
 <ul>
 <li><strong><a href="notebooks/01_getting_started/">Tutorials</a></strong> - Step-by-step guides to get you started</li>
