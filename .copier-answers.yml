@@ -8,7 +8,7 @@ gh_action_docs_preview: false
 github_handle: cmungall
 github_org: linkml
 license: Apache-2.0
-project_description: This is the project description.
+project_description: A compliance analysis tool for LinkML data files
 project_name: linkml-data-qc
 project_slug: linkml_data_qc
 
