@@ -37,16 +37,23 @@ linkml-data-qc data/ -s schema.yaml -t TargetClass --min-compliance 70
 - **Visual dashboards** - Generate PNG dashboard images (optional viz extras)
 - **CI/CD integration** - Exit codes for automated pipelines
 
-## Visual Dashboard
+## Visual Dashboards
 
 Generate visual QC dashboards to quickly assess data quality:
 
 ```bash
 pip install linkml-data-qc[viz]
+
+# Single PNG dashboard
 linkml-data-qc data.yaml -s schema.yaml -t MyClass --dashboard qc_dashboard.png
+
+# Full HTML dashboard site (for GitHub Pages)
+linkml-data-qc data/ -s schema.yaml -t MyClass --dashboard-dir ./dashboard/
 ```
 
 ![Example Dashboard](assets/dashboards/dashboard_example.png)
+
+See a live example: [dismech QC Dashboard](https://monarch-initiative.github.io/dismech/dashboard/)
 
 ## Documentation
 

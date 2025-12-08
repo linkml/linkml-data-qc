@@ -16,6 +16,7 @@ A compliance analysis tool for LinkML data files. Measures how well your data po
 - **Threshold violations**: Set minimum compliance requirements and detect violations
 - **Multiple output formats**: JSON, CSV, and human-readable text
 - **Multi-file reports**: Aggregate compliance across an entire knowledge base
+- **HTML dashboards**: Generate static dashboard sites for GitHub Pages (see [dismech example](https://monarch-initiative.github.io/dismech/dashboard/))
 
 ## Installation
 
