@@ -1,5 +1,11 @@
 # linkml-data-qc
 
+[![PyPI version](https://badge.fury.io/py/linkml-data-qc.svg)](https://badge.fury.io/py/linkml-data-qc)
+[![Python versions](https://img.shields.io/pypi/pyversions/linkml-data-qc.svg)](https://pypi.org/project/linkml-data-qc/)
+[![License](https://img.shields.io/pypi/l/linkml-data-qc.svg)](https://github.com/linkml/linkml-data-qc/blob/main/LICENSE)
+[![Tests](https://github.com/linkml/linkml-data-qc/actions/workflows/qc.yml/badge.svg)](https://github.com/linkml/linkml-data-qc/actions/workflows/qc.yml)
+[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://linkml.github.io/linkml-data-qc/)
+
 A compliance analysis tool for LinkML data files. Measures how well your data populates `recommended: true` slots defined in LinkML schemas.
 
 ## Features
