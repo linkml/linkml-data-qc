@@ -5,6 +5,7 @@ Uses subprocess to test actual CLI invocation.
 """
 
 import json
+import os
 import subprocess
 from pathlib import Path
 
@@ -19,11 +20,14 @@ POOR_FILE = DATA_DIR / "person_poor.yaml"
 
 def run_cli(*args: str, expect_error: bool = False) -> subprocess.CompletedProcess:
     """Run the CLI with given arguments."""
+    # Disable color output to avoid ANSI escape codes in CI environments
+    env = {"NO_COLOR": "1", "TERM": "dumb"}
     result = subprocess.run(
         ["uv", "run", "linkml-data-qc", *args],
         capture_output=True,
         text=True,
         cwd=ROOT_DIR,
+        env={**os.environ, **env},
     )
     if not expect_error and result.returncode != 0:
         print(f"STDOUT: {result.stdout}")
