@@ -1,0 +1,1562 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://linkml.github.io/linkml-data-qc/philosophy/">
+      
+      
+        <link rel="prev" href="../reference/paths/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Philosophy - linkml-data-qc</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#the-gap-between-valid-data-and-quality-data" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="linkml-data-qc" class="md-header__button md-logo" aria-label="linkml-data-qc" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            linkml-data-qc
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Philosophy
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/linkml/linkml-data-qc" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="linkml-data-qc" class="md-nav__button md-logo" aria-label="linkml-data-qc" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    linkml-data-qc
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/linkml/linkml-data-qc" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tutorials
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Tutorials
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notebooks/01_getting_started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started with linkml-data-qc
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notebooks/02_python_api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python API Tutorial
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notebooks/03_complex_hierarchies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Working with Complex Hierarchical Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notebooks/04_tabular_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QC for Tabular Data (CSV/TSV)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notebooks/05_valueset_qc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QC for Value Sets and Enums
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notebooks/06_dashboards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QC Dashboards and Visualizations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How-To Guides
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    How-To Guides
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../how-to/ci-integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CI/CD Integration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../how-to/configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cli-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CLI Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/paths/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Path Notation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Explanation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Explanation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Philosophy
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Philosophy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-limits-of-binary-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Limits of Binary Validation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-quality-as-a-multidimensional-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Quality as a Multidimensional Concept
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#completeness-the-missing-middle-ground" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Completeness: The Missing Middle Ground
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-binary-approaches-fail-for-completeness" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why Binary Approaches Fail for Completeness
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-measurement-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Measurement Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#from-measurement-to-quality-gates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        From Measurement to Quality Gates
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#field-classification-in-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Field Classification in Practice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#weighted-scoring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Weighted Scoring
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hierarchical-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hierarchical Analysis
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-role-of-thresholds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Role of Thresholds
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entropy-and-data-quality-degradation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entropy and Data Quality Degradation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#connecting-to-curation-workflows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connecting to Curation Workflows
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary-two-complementary-approaches" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary: Two Complementary Approaches
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-this-applies-to-linkml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How This Applies to LinkML
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further Reading
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-limits-of-binary-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Limits of Binary Validation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-quality-as-a-multidimensional-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Quality as a Multidimensional Concept
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#completeness-the-missing-middle-ground" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Completeness: The Missing Middle Ground
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-binary-approaches-fail-for-completeness" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why Binary Approaches Fail for Completeness
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-measurement-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Measurement Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#from-measurement-to-quality-gates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        From Measurement to Quality Gates
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#field-classification-in-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Field Classification in Practice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#weighted-scoring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Weighted Scoring
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hierarchical-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hierarchical Analysis
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-role-of-thresholds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Role of Thresholds
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entropy-and-data-quality-degradation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entropy and Data Quality Degradation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#connecting-to-curation-workflows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connecting to Curation Workflows
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary-two-complementary-approaches" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary: Two Complementary Approaches
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-this-applies-to-linkml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How This Applies to LinkML
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further Reading
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="the-gap-between-valid-data-and-quality-data">The Gap Between Valid Data and Quality Data</h1>
+<p>This document explores the conceptual foundations of data quality assessment and explains
+why measuring completeness requires fundamentally different approaches than binary validation.</p>
+<h2 id="the-limits-of-binary-validation">The Limits of Binary Validation</h2>
+<p>Most data validation systems operate on a pass/fail model. A record either conforms to a schema
+or it doesn't. An email field contains a valid email address, or it's rejected. A date falls
+within an acceptable range, or it fails validation. This binary approach is computationally
+tractable and provides clear, actionable signals: fix this error, then proceed.</p>
+<p>But binary validation answers only one question: <em>"Is this data structurally acceptable?"</em></p>
+<p>It cannot answer the questions that matter most for real-world use:</p>
+<ul>
+<li>Is this data <em>useful</em> for its intended purpose?</li>
+<li>Does this dataset contain <em>enough</em> information to support analysis?</li>
+<li>Are we making <em>progress</em> toward a well-curated knowledge base?</li>
+<li>Which areas of our data need the <em>most</em> attention?</li>
+</ul>
+<p>These questions require measurement on a continuum, not binary classification.</p>
+<h2 id="data-quality-as-a-multidimensional-concept">Data Quality as a Multidimensional Concept</h2>
+<p>The foundational work by <a href="http://web.mit.edu/tdqm/www/tdqmpub/beyondaccuracy_files/beyondaccuracy.html">Wang and Strong (1996)</a>
+established that data quality is fundamentally about <strong>"fitness for use"</strong>—a definition that
+emphasizes the consumer's perspective rather than abstract correctness. Their research identified
+15 dimensions of data quality organized into four categories:</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Dimensions</th>
+<th>Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Intrinsic</strong></td>
+<td>Accuracy, Believability, Objectivity, Reputation</td>
+<td>Quality inherent to the data itself</td>
+</tr>
+<tr>
+<td><strong>Contextual</strong></td>
+<td>Completeness, Relevancy, Timeliness, Value-added, Appropriate amount</td>
+<td>Quality relative to the task at hand</td>
+</tr>
+<tr>
+<td><strong>Representational</strong></td>
+<td>Interpretability, Ease of understanding, Conciseness, Consistency</td>
+<td>How data is presented and formatted</td>
+</tr>
+<tr>
+<td><strong>Accessibility</strong></td>
+<td>Access, Security</td>
+<td>How easily data can be obtained</td>
+</tr>
+</tbody>
+</table>
+<p>Notice that <em>validity</em>—the concern of schema validators—maps primarily to the Intrinsic
+category. But <em>completeness</em> is a Contextual dimension: whether data is complete depends
+entirely on what you're trying to do with it.</p>
+<h2 id="completeness-the-missing-middle-ground">Completeness: The Missing Middle Ground</h2>
+<p>Completeness is particularly interesting because it occupies the gap between validation
+and curation:</p>
+<p><strong>Validation asks:</strong> "Does this field contain a valid value?"
+<strong>Completeness asks:</strong> "Is this field populated at all?"
+<strong>Curation asks:</strong> "Is this field populated with the <em>right</em> information?"</p>
+<p>A customer record with an email field containing <code>test@example.com</code> passes validation
+(it's a syntactically valid email) but may fail completeness expectations in different ways:</p>
+<ul>
+<li>It might be a placeholder that needs replacement</li>
+<li>The field might be present but contextually irrelevant</li>
+<li>The surrounding record might lack other important fields</li>
+</ul>
+<p>This is why <a href="https://icedq.com/6-data-quality-dimensions">data quality frameworks</a>
+distinguish between:</p>
+<ul>
+<li><strong>Required fields</strong> — Must be present; absence is a validation error</li>
+<li><strong>Optional fields</strong> — May be absent without affecting validity</li>
+<li><strong>Recommended fields</strong> — <em>Should</em> be present for quality data, but absence isn't fatal</li>
+</ul>
+<p>The third category is crucial. Recommended fields encode institutional knowledge about
+what makes data <em>useful</em>, not just <em>acceptable</em>. They represent the difference between
+a minimal skeleton that passes validation and a rich record that serves its purpose well.</p>
+<h2 id="why-binary-approaches-fail-for-completeness">Why Binary Approaches Fail for Completeness</h2>
+<p>Consider a biomedical knowledge base with 10,000 disease entries. A binary completeness
+check might report:</p>
+<pre><code>❌ 3,247 entries missing description field
+❌ 1,892 entries missing ontology term binding
+✓ All entries have required name field
+</code></pre>
+<p>This tells you something, but not enough:</p>
+<ul>
+<li>Are the missing descriptions concentrated in rare diseases (where information is scarce)?</li>
+<li>Is the 80% completion rate for ontology terms good or bad for your use case?</li>
+<li>Which specific areas should curators prioritize?</li>
+<li>Are things getting better or worse over time?</li>
+</ul>
+<p>What you need is a <em>measurement</em> approach that produces continuous scores, supports
+aggregation at multiple levels, and enables tracking over time. This is precisely what
+distinguishes quality <em>assessment</em> from validation.</p>
+<h2 id="the-measurement-problem">The Measurement Problem</h2>
+<p><a href="https://www.anomalo.com/blog/continuous-monitoring-for-data-quality-solutions-for-reliable-data/">Data quality monitoring</a>
+in production systems typically involves setting thresholds:</p>
+<ul>
+<li>Alert if completeness drops below 90%</li>
+<li>Fail the pipeline if null rates exceed 5%</li>
+<li>Block deployment if any critical field falls below threshold</li>
+</ul>
+<p>But threshold-setting is itself a nuanced problem:</p>
+<ol>
+<li>
+<p><strong>Different fields have different importance.</strong> A missing description is less critical
+   than a missing identifier. Simple percentage calculations treat all fields equally.</p>
+</li>
+<li>
+<p><strong>Context matters.</strong> 70% completeness might be excellent for a newly created dataset
+   but unacceptable for a mature knowledge base.</p>
+</li>
+<li>
+<p><strong>Aggregation level matters.</strong> Global completeness masks local problems. A dataset
+   might be 95% complete overall while specific categories hover at 40%.</p>
+</li>
+<li>
+<p><strong>Thresholds need calibration.</strong> Initial thresholds often prove too strict or too
+   lenient once real data flows through the system.</p>
+</li>
+</ol>
+<p>This suggests that completeness measurement should be:</p>
+<ul>
+<li><strong>Weighted</strong> — More important fields contribute more to the score</li>
+<li><strong>Hierarchical</strong> — Scores at global, category, and item levels</li>
+<li><strong>Configurable</strong> — Thresholds and weights adjustable per context</li>
+<li><strong>Transparent</strong> — Individual contributions visible for debugging</li>
+</ul>
+<h2 id="from-measurement-to-quality-gates">From Measurement to Quality Gates</h2>
+<p>The <a href="https://datascience.codata.org/articles/10.5334/dsj-2020-041">FAIR Data Maturity Model</a>
+provides a useful analogy. Rather than asking "Is this data FAIR?" (binary), it asks
+"How FAIR is this data?" (continuous) across multiple indicators, each scored on a
+maturity scale.</p>
+<p>Similarly, completeness assessment works best as a <a href="https://www.infoq.com/articles/pipeline-quality-gates/">quality gate</a>
+that enforces minimum standards while providing visibility into the full picture:</p>
+<pre><code>┌─────────────────────────────────────────────────────────┐
+│ Hard Validation          │ Completeness Assessment     │
+│ (Binary: Pass/Fail)      │ (Continuous: 0-100%)        │
+├──────────────────────────┼─────────────────────────────┤
+│ Required fields present? │ What % of recommended       │
+│ Types correct?           │ fields are populated?       │
+│ Values in range?         │ Which areas need work?      │
+│ References resolve?      │ Are we improving over time? │
+└──────────────────────────┴─────────────────────────────┘
+</code></pre>
+<p>The left side blocks bad data from entering the system. The right side measures
+how <em>good</em> the data that passes validation actually is.</p>
+<h2 id="field-classification-in-practice">Field Classification in Practice</h2>
+<p>Effective completeness tracking requires thoughtful field classification:</p>
+<table>
+<thead>
+<tr>
+<th>Classification</th>
+<th>Validation Behavior</th>
+<th>Completeness Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Required</strong></td>
+<td>Reject if missing</td>
+<td>Not tracked (always 100%)</td>
+</tr>
+<tr>
+<td><strong>Recommended</strong></td>
+<td>Accept if missing</td>
+<td>Tracked and scored</td>
+</tr>
+<tr>
+<td><strong>Optional</strong></td>
+<td>Accept if missing</td>
+<td>Not tracked</td>
+</tr>
+<tr>
+<td><strong>Conditional</strong></td>
+<td>Depends on context</td>
+<td>May be tracked based on context</td>
+</tr>
+</tbody>
+</table>
+<p>The key insight is that "recommended" fields encode domain expertise about data quality.
+A disease entry <em>can</em> exist with just a name, but a <em>useful</em> disease entry includes
+descriptions, ontology term bindings, and evidence citations. Schema designers capture
+this knowledge by marking fields as recommended.</p>
+<h2 id="weighted-scoring">Weighted Scoring</h2>
+<p>Not all recommended fields matter equally. <a href="https://www.collibra.com/blog/the-6-dimensions-of-data-quality">Industry practice</a>
+suggests weighting fields by business impact:</p>
+<pre><code>weighted_compliance = Σ(populated_count × weight) / Σ(total_count × weight) × 100
+</code></pre>
+<p>This allows fine-grained prioritization:</p>
+<ul>
+<li>Ontology term bindings might be critical for interoperability (weight: 2.0)</li>
+<li>Free-text descriptions are nice to have (weight: 0.5)</li>
+<li>Machine-readable synonyms are highly valued (weight: 1.5)</li>
+</ul>
+<p>Weights reflect organizational priorities and use-case requirements, making completeness
+measurement contextual—exactly as Wang and Strong's framework suggests it should be.</p>
+<h2 id="hierarchical-analysis">Hierarchical Analysis</h2>
+<p>Aggregate scores hide important details. A dataset at 85% global completeness might have:</p>
+<ul>
+<li>100% completeness for well-curated categories</li>
+<li>40% completeness for newly added categories</li>
+<li>A handful of items with 0% completeness dragging down averages</li>
+</ul>
+<p>Hierarchical scoring reveals these patterns:</p>
+<pre><code>Global Compliance: 85.0%
+├── Category A: 100.0%
+├── Category B: 95.0%
+├── Category C: 42.0%    ← Problem area
+│   ├── Item C.1: 80.0%
+│   ├── Item C.2: 25.0%  ← Worst offender
+│   └── Item C.3: 20.0%
+└── Category D: 88.0%
+</code></pre>
+<p>This transforms completeness from a single number into actionable intelligence:
+<em>these specific items need attention</em>.</p>
+<h2 id="the-role-of-thresholds">The Role of Thresholds</h2>
+<p>Thresholds convert continuous measurements back into actionable signals. Rather than
+asking "what's our completeness percentage?" (interesting but not actionable), thresholds
+answer "is our completeness <em>acceptable</em>?" (actionable).</p>
+<p>Effective threshold design recognizes:</p>
+<ul>
+<li><strong>Path-specific thresholds</strong>: Critical paths (e.g., <code>diseases[].ontology_term</code>)
+  might require 90% while others accept 60%</li>
+<li><strong>Violation reporting</strong>: When thresholds are breached, report the gap so teams
+  know how much work is needed</li>
+<li><strong>Progressive tightening</strong>: Start with achievable thresholds, then raise them as
+  data quality improves</li>
+</ul>
+<h2 id="entropy-and-data-quality-degradation">Entropy and Data Quality Degradation</h2>
+<p>Information theory offers another lens on completeness. <a href="http://www.infonomics.ltd.uk/blog/2014/05/08/how-information-entropy-teaches-us-to-improve-data-quality/">Shannon entropy</a>
+measures the information content of a message. A fully-populated record with rich
+metadata has high information content; a sparse record with only required fields has low
+information content.</p>
+<p>More practically, data quality degrades over time unless actively maintained. Records
+become stale. Field semantics drift. New requirements emerge that existing data doesn't
+satisfy. Continuous completeness monitoring detects these trends before they become crises.</p>
+<h2 id="connecting-to-curation-workflows">Connecting to Curation Workflows</h2>
+<p>Completeness measurement is most valuable when it connects to curation workflows:</p>
+<ol>
+<li><strong>Identify gaps</strong>: Which items have the lowest completeness?</li>
+<li><strong>Prioritize work</strong>: Given limited curator time, which gaps matter most?</li>
+<li><strong>Track progress</strong>: Is curation effort actually improving completeness?</li>
+<li><strong>Enforce standards</strong>: Prevent merging data that would regress quality</li>
+</ol>
+<p>This positions completeness assessment as infrastructure for data stewardship, not just
+a metric to report.</p>
+<h2 id="summary-two-complementary-approaches">Summary: Two Complementary Approaches</h2>
+<table>
+<thead>
+<tr>
+<th>Aspect</th>
+<th>Validation</th>
+<th>Completeness Assessment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Question</strong></td>
+<td>Is this data acceptable?</td>
+<td>Is this data useful?</td>
+</tr>
+<tr>
+<td><strong>Output</strong></td>
+<td>Pass/Fail</td>
+<td>Percentage (0-100%)</td>
+</tr>
+<tr>
+<td><strong>Scope</strong></td>
+<td>Required constraints</td>
+<td>Recommended fields</td>
+</tr>
+<tr>
+<td><strong>Action</strong></td>
+<td>Block bad data</td>
+<td>Guide curation effort</td>
+</tr>
+<tr>
+<td><strong>Granularity</strong></td>
+<td>Per-record</td>
+<td>Hierarchical/aggregated</td>
+</tr>
+<tr>
+<td><strong>Weights</strong></td>
+<td>Equal (all required)</td>
+<td>Configurable by importance</td>
+</tr>
+</tbody>
+</table>
+<p>Both are necessary. Validation ensures data integrity. Completeness assessment measures
+data utility. Together, they provide a complete picture of data quality.</p>
+<hr />
+<h2 id="how-this-applies-to-linkml">How This Applies to LinkML</h2>
+<p>In LinkML schemas, the distinction between required and recommended fields is explicit:</p>
+<ul>
+<li><strong>Required fields</strong> (<code>required: true</code>) — Enforced by LinkML validators</li>
+<li><strong>Recommended fields</strong> (<code>recommended: true</code>) — Not enforced, but tracked by this tool</li>
+</ul>
+<p>This makes LinkML particularly well-suited for completeness assessment: the schema itself
+encodes which fields matter for quality, and the tool can automatically discover and
+measure them without additional configuration.</p>
+<p>For implementation details, path notation syntax, and configuration options, see
+the <a href="../cli-reference.md">Reference</a> and <a href="../how-to/configuration.md">How-To</a> sections.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Wang, R. Y. &amp; Strong, D. M. (1996). <a href="http://web.mit.edu/tdqm/www/tdqmpub/beyondaccuracy_files/beyondaccuracy.html">Beyond Accuracy: What Data Quality Means to Data Consumers</a>. <em>Journal of Management Information Systems</em>, 12(4), 5-33.</li>
+<li>RDA Working Group (2020). <a href="https://datascience.codata.org/articles/10.5334/dsj-2020-041">FAIR Data Maturity Model</a>. <em>Data Science Journal</em>.</li>
+<li>DAMA-NL (2020). <a href="https://www.dama-nl.org/wp-content/uploads/2020/09/DDQ-Dimensions-of-Data-Quality-Research-Paper-version-1.2-d.d.-3-Sept-2020.pdf">Dimensions of Data Quality</a>. Research Paper.</li>
+<li><a href="https://www.tdwg.org/community/bdq/">TDWG Biodiversity Data Quality Interest Group</a> — Framework for assessing fitness for use in biodiversity data.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.tabs.link"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>
